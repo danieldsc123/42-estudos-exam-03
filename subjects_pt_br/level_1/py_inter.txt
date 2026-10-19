@@ -1,0 +1,19 @@
+Nome do exercício: py_inter
+Arquivo esperado : py_inter.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que retorne uma string com os caracteres que aparecem
+nas duas strings, sem repetições. Os caracteres devem ser adicionados
+na ordem em que aparecem na primeira string.
+
+Sua função deve ser declarada da seguinte forma:
+
+    def inter(s1: str, s2: str) -> str:
+
+Exemplos:
+    inter("hello", "world")   -> "lo"
+    inter("banana", "band")   -> "ban"
+    inter("abcabc", "bc")     -> "bc"
+    inter("abc", "xyz")       -> ""
+    inter("", "abc")          -> ""

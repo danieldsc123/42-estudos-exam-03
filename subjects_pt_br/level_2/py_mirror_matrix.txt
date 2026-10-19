@@ -1,0 +1,18 @@
+Nome do exercício: py_mirror_matrix
+Arquivo esperado : py_mirror_matrix.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Dada uma matriz bidimensional (lista de listas), retorne uma nova matriz
+em que os elementos de cada linha estejam em ordem inversa.
+
+Sua função deve ser declarada da seguinte forma:
+
+    def mirror_matrix(matrix: list[list[int]]) -> list[list[int]]:
+
+Exemplos:
+    mirror_matrix([[1,2,3],[4,5,6]])      -> [[3,2,1],[6,5,4]]
+    mirror_matrix([[1,2],[3,4],[5,6]])    -> [[2,1],[4,3],[6,5]]
+    mirror_matrix([[7]])                  -> [[7]]
+    mirror_matrix([[1,2,3,4]])            -> [[4,3,2,1]]
+    mirror_matrix([[-1,-2],[-3,-4]])      -> [[-2,-1],[-4,-3]]

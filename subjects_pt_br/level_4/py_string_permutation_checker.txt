@@ -1,0 +1,23 @@
+Nome do exercício: py_string_permutation_checker
+Arquivo esperado : py_string_permutation_checker.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que determine se duas strings são permutações uma da outra.
+A comparação diferencia maiúsculas de minúsculas. Espaços em branco e sinais
+de pontuação contam como caracteres comuns.
+Strings vazias são permutações uma da outra.
+
+Sua função deve ser declarada da seguinte forma:
+
+    def string_permutation_checker(s1: str, s2: str) -> bool:
+
+Exemplos:
+    string_permutation_checker("abc", "bca")              -> True
+    string_permutation_checker("abc", "def")              -> False
+    string_permutation_checker("listen", "silent")        -> True
+    string_permutation_checker("hello", "bello")          -> False
+    string_permutation_checker("", "")                    -> True
+    string_permutation_checker("a", "")                   -> False
+    string_permutation_checker("Abc", "abc")              -> False
+    string_permutation_checker("a gentleman","elegant man")-> True

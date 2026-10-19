@@ -12,6 +12,7 @@ def cryptic_sorter(strings: list[str]) -> list[str]:
 
     return strings
 
+
 """def cryptic_sorter(strings: list[str]) -> list[str]:
     strings.sort(key=lambda s: (
         len(s),

@@ -1,0 +1,22 @@
+Nome do exercício: py_hidenp
+Arquivo esperado : py_hidenp.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que verifique se a string 'small' é uma subsequência
+de 'big'. Ser uma subsequência significa que todos os caracteres de 'small'
+aparecem em 'big' na mesma ordem, mas não necessariamente de forma consecutiva.
+A função diferencia maiúsculas de minúsculas.
+
+Sua função deve ser declarada da seguinte forma:
+
+    def hidenp(small: str, big: str) -> bool:
+
+Exemplos:
+    hidenp("abc", "a1b2c3")              -> True
+    hidenp("ace", "abcde")               -> True
+    hidenp("aec", "abcde")               -> False
+    hidenp("", "abc")                    -> True
+    hidenp("abc", "ab")                  -> False
+    hidenp("aaaa", "aaa")                -> False
+    hidenp("sing","subsequence testing") -> True

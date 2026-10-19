@@ -1,0 +1,24 @@
+Nome do exercício: py_string_sculptor
+Arquivo esperado : py_string_sculptor.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que transforme uma string alternando entre minúsculas
+e maiúsculas apenas nos caracteres alfabéticos.
+Caracteres não alfabéticos permanecem inalterados e NÃO são contados
+no índice de alternância.
+O primeiro caractere alfabético deve ficar em minúscula, o segundo em
+maiúscula, e assim por diante.
+Espaços reiniciam a alternância (o próximo caractere alfabético após um
+espaço volta a ficar em minúscula).
+
+Sua função deve ser declarada da seguinte forma:
+
+    def string_sculptor(text: str) -> str:
+
+Exemplos:
+    string_sculptor("hello")        -> "hElLo"
+    string_sculptor("Hello World")  -> "hElLo wOrLd"
+    string_sculptor("abc123def")    -> "aBc123DeF"
+    string_sculptor("Python3.9!")   -> "pYtHoN3.9!"
+    string_sculptor("")             -> ""

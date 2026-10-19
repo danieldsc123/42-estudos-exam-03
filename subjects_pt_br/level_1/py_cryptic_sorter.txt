@@ -1,0 +1,33 @@
+Nome do exercício: py_cryptic_sorter
+Arquivo esperado : py_cryptic_sorter.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que ordene uma lista de strings segundo vários critérios:
+1. Critério principal: comprimento da string (as mais curtas primeiro).
+2. Critério secundário: ordem ASCII, mas comparando letras sem diferenciar
+   maiúsculas de minúsculas (para strings de mesmo comprimento).
+3. Critério terciário: quantidade de vogais (em ordem crescente, para strings
+   de mesmo comprimento e iguais na comparação lexicográfica).
+4. Strings iguais devem manter a ordem em que aparecem na lista de entrada.
+
+Sua função deve ser declarada da seguinte forma:
+
+    def cryptic_sorter(strings: list[str]) -> list[str]:
+
+A função deve retornar a lista ordenada.
+
+Sua função deve lidar com:
+  - Strings vazias e listas vazias.
+  - Strings com maiúsculas e minúsculas (considere-as em minúsculas ao ordenar).
+  - Caracteres especiais (ignore-os na contagem de vogais).
+
+Exemplos:
+    cryptic_sorter(["apple","cat","banana","dog","elephant"])
+        -> ["cat","dog","apple","banana","elephant"]
+    cryptic_sorter(["aaa","bbb","AAA","BBB"])
+        -> ["aaa", "AAA", "bbb", "BBB"]
+    cryptic_sorter(["hello","world","hi","test"])
+        -> ["hi","test","hello","world"]
+    cryptic_sorter([])       -> []
+    cryptic_sorter([""])     -> [""]

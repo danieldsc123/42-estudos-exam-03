@@ -1,0 +1,26 @@
+Nome do exercício: py_bracket_validator
+Arquivo esperado : py_bracket_validator.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que verifique se os parênteses, colchetes e chaves
+em uma string são válidos.
+
+Uma string é válida se cada símbolo de abertura tiver um símbolo de
+fechamento correspondente, na ordem correta.
+
+Símbolos permitidos: (), [], {}
+
+Sua função deve ser declarada da seguinte forma:
+
+    def bracket_validator(s: str) -> bool:
+
+Exemplos:
+    bracket_validator("()")           -> True
+    bracket_validator("()[]{}")       -> True
+    bracket_validator("(]")           -> False
+    bracket_validator("([)]")         -> False
+    bracket_validator("{[]}")         -> True
+    bracket_validator("hello(world)") -> True
+    bracket_validator("((())")        -> False
+    bracket_validator("")             -> True

@@ -1,0 +1,22 @@
+Nome do exercício: py_pattern_tracker
+Arquivo esperado : py_pattern_tracker.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que conte a quantidade de pares válidos de dígitos
+consecutivos em uma string. Um par válido consiste em dois dígitos adjacentes
+em que o segundo é exatamente uma unidade maior que o primeiro.
+Um 9 seguido de um 0 NÃO é um par válido.
+
+Sua função deve ser declarada da seguinte forma:
+
+    def pattern_tracker(text: str) -> int:
+
+Exemplos:
+    pattern_tracker("123")        -> 2
+    pattern_tracker("12a34")      -> 2
+    pattern_tracker("987654321")  -> 0
+    pattern_tracker("01234567")   -> 7
+    pattern_tracker("abc")        -> 0
+    pattern_tracker("1a2b3c4")    -> 0
+    pattern_tracker("112233")     -> 2

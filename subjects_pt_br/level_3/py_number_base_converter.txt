@@ -1,0 +1,23 @@
+Nome do exercício: py_number_base_converter
+Arquivo esperado : py_number_base_converter.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que converta um número de uma base para outra.
+A função deve aceitar bases de 2 a 36, inclusive.
+Use os dígitos de 0 a 9 e as letras de A a Z para os valores de 10 a 35.
+Retorne "ERROR" para entradas inválidas.
+
+Sua função deve ser declarada da seguinte forma:
+
+    def number_base_converter(number: str, from_base: int, to_base: int) -> str:
+
+Exemplos:
+    number_base_converter("1010", 2, 10)  -> "10"
+    number_base_converter("FF", 16, 10)   -> "255"
+    number_base_converter("255", 10, 16)  -> "FF"
+    number_base_converter("123", 10, 2)   -> "1111011"
+    number_base_converter("Z", 36, 10)    -> "35"
+    number_base_converter("35", 10, 36)   -> "Z"
+    number_base_converter("123", 1, 10)   -> "ERROR"
+    number_base_converter("G", 16, 10)    -> "ERROR"

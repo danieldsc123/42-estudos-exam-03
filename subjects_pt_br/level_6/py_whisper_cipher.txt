@@ -1,0 +1,21 @@
+Nome do exercício: py_whisper_cipher
+Arquivo esperado : py_whisper_cipher.py
+Funções permitidas: Nenhuma
+--------------------------------------------------------------------------------
+
+Escreva uma função que crie uma cifra de César deslocando as letras de uma
+string por uma quantidade especificada.
+Caracteres não alfabéticos devem permanecer inalterados.
+O deslocamento pode ser negativo (deslocamento para a esquerda).
+
+Sua função deve ser declarada da seguinte forma:
+
+    def whisper_cipher(text: str, shift: int) -> str:
+
+Exemplos:
+    whisper_cipher("hello", 3)       -> "khoor"
+    whisper_cipher("Hello World!", 1)-> "Ifmmp Xpsme!"
+    whisper_cipher("xyz", 3)         -> "abc"
+    whisper_cipher("ABC123def", 5)   -> "FGH123ijk"
+    whisper_cipher("", 10)           -> ""
+    whisper_cipher("abc", -3)        -> "xyz"
